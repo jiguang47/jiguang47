@@ -40,7 +40,7 @@
 
 #### 💻 Featured Projects
 
-- ⌨️ **[KeyForge 键造局 (sz260624)](https://github.com/jiguang47/sz260624)** — 受控 Agent Harness 客制化外设电商与人机协同客服系统（前置情绪秒转人工 · `SkillScope` 权限裁剪 · 事实溯源与禁写护栏）
+- ⌨️ **[KeyForge 键造局](https://github.com/jiguang47/KeyForge)** — 受控 Agent Harness 客制化外设电商与人机协同客服系统（前置情绪秒转人工 · `SkillScope` 权限裁剪 · 事实溯源与禁写护栏）
 - 📊 **[Intelligent Digital Attribution](https://github.com/jiguang47/Intelligent_digital_attribution)** — 智能数字归因分析平台
 - 🔗 **[LR_Langchain](https://github.com/jiguang47/LR_Langchain)** — LangChain 智能体链路实践
 
